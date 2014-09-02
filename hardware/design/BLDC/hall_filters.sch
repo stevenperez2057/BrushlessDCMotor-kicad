@@ -29,7 +29,6 @@ LIBS:opto
 LIBS:atmel
 LIBS:contrib
 LIBS:valves
-LIBS:mrk-industries
 LIBS:crf_1
 LIBS:BLDC_4-cache
 EELAYER 24 0
